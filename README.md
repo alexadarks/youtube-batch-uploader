@@ -1,17 +1,14 @@
-<p align="center">
-  <b>🇬🇧 English</b> · <a href="README.es.md">🇪🇸 Español</a>
-</p>
+<p align="center"><img src="docs/images/banner-en.png" alt="YouTube Batch Uploader: upload your Reels to YouTube in batches"></p>
+
+<h1 align="center">YouTube Batch Uploader</h1>
 
 <p align="center">
-  <img src="docs/images/banner-en.png" alt="YouTube Batch Uploader — upload 100+ videos with metadata, smart scheduling and automatic retries" width="100%">
+  <img src="https://img.shields.io/badge/Python-3.8+-FF4455?style=for-the-badge&labelColor=1A0B10" alt="Python 3.8+">
+  <img src="https://img.shields.io/badge/macOS-Claude-FFC94D?style=for-the-badge&labelColor=1A0B10" alt="macOS Claude">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4CC38A?style=for-the-badge&labelColor=1A0B10" alt="License MIT"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.8+-blue.svg" alt="Python 3.8+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/platform-macOS-lightgrey.svg" alt="macOS">
-  <img src="https://img.shields.io/badge/built%20with-Claude-d97757.svg" alt="Built with Claude">
-</p>
+<p align="center"><b>English</b> · <a href="README.es.md"><b>Español</b></a><br>Creado por / Created by <a href="https://github.com/alexadarks">Alexa Ramírez</a></p>
 
 <p align="center">
   <b>Stop uploading videos one by one.</b><br>
@@ -44,7 +41,7 @@ Step-by-step guides: [Podcasters](examples/PODCASTERS.md) · [Reels creators](ex
 ## 🧭 How it works
 
 <p align="center">
-  <img src="docs/images/workflow-en.png" alt="Workflow: video folder → preview spreadsheet → upload queue → scheduled batches" width="100%">
+  <img src="docs/images/como-funciona-en.png" alt="Four steps: get your Reels, add titles, build the queue, Claude uploads in batches" width="100%">
 </p>
 
 ---
